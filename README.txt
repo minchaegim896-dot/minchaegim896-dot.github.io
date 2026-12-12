@@ -1,1 +1,0 @@
-EPL Scene 1–9. Open index.html. Scene 4 is the new interactive points game. Scroll snap is enabled; long sticky scenes retain internal scroll travel. Upload all files and folders to GitHub Pages root.
