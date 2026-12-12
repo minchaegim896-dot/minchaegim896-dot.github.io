@@ -1,0 +1,2 @@
+html{scroll-snap-type:y mandatory;overflow-anchor:none;scroll-behavior:smooth} .hero-section,main#scene,.rule,.rise-scene,.derby-scene,.players-section,.fans-section,.final-scene{scroll-snap-align:start end;scroll-snap-stop:always} .points-panel{scroll-snap-align:start;scroll-snap-stop:always} .players-section{min-height:100vh;box-sizing:border-box} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.players-section{scroll-snap-align:start;scroll-snap-stop:always}
